@@ -1,0 +1,33 @@
+{
+  "name": "nepeth",
+  "version": "1.0.0",
+  "description": "Nepeth Desktop VPN Client - Himalayan Dark Mode",
+  "author": "Nepeth",
+  "main": "./out/main/main.js",
+  "type": "module",
+  "scripts": {
+    "start": "electron-vite preview",
+    "dev": "electron-vite dev",
+    "build": "electron-vite build",
+    "dist": "electron-vite build && electron-builder",
+    "dist:mac": "electron-vite build && electron-builder --mac",
+    "dist:win": "electron-vite build && electron-builder --win"
+  },
+  "dependencies": {
+    "axios": "^1.6.8",
+    "lucide-react": "^0.368.0",
+    "yaml": "^2.4.2"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.2.1",
+    "autoprefixer": "^10.4.19",
+    "electron": "^29.1.5",
+    "electron-builder": "^25.1.8",
+    "electron-vite": "^2.1.0",
+    "postcss": "^8.4.38",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "tailwindcss": "^3.4.3",
+    "vite": "^5.2.8"
+  }
+}
